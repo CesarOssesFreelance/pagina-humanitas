@@ -1,0 +1,157 @@
+/* Adaptaciones Humanitas sobre el template Nexa. */
+.skip-link { position: fixed; top: -100px; left: 16px; padding: 12px 20px; background: var(--accent-color); color: white; z-index: 10000; }
+.skip-link:focus { top: 12px; }
+.header .logo img { max-height: 52px; max-width: 190px; object-fit: contain; }
+.header .logo img + img { width: 48px; margin-left: 6px; }
+.mobile-nav-toggle { border: 0; background: none; padding: 6px; }
+.eyebrow { display: block; color: #65c8b6; font-size: .78rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 18px; }
+.hero .hero-content h1 { max-width: 1000px; margin-left: auto; margin-right: auto; }
+.hero .hero-content .hero-brand { display: block; width: clamp(210px, 32vw, 380px); max-width: 85%; height: auto; margin: 0 auto 30px; }
+.hero .hero-content p { max-width: 940px; font-size: 1.08rem; line-height: 1.85; margin: 0 auto 32px; }
+.hero .hero-btns { flex-wrap: wrap; gap: 16px; }
+.hero .hero-btns a { white-space: normal; }
+.featured-service { position: relative; max-width: 950px; margin: 54px auto 30px; padding: 34px; border: 1px solid #237a68; border-radius: 20px; background: linear-gradient(120deg, #123c35, #14201f); }
+.featured-service h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
+.featured-service p { line-height: 1.8; }
+.featured-service a, .service-block a { color: #70d5bf; font-weight: 600; }
+.humanitas-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; margin: 30px 0; }
+.humanitas-grid.four { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.humanitas-grid.three { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.humanitas-card { padding: 30px; border-radius: 16px; background: var(--surface-color); border: 1px solid #ffffff12; min-width: 0; }
+.humanitas-card > i { display: block; font-size: 1.9rem; color: #65c8b6; margin-bottom: 20px; }
+.humanitas-card h3 { font-size: 1.2rem; line-height: 1.45; }
+.humanitas-card h3:empty { display: none; }
+.humanitas-card p { line-height: 1.8; margin-bottom: 0; }
+.hero .humanitas-card { padding: 24px; background: #172621; position: relative; }
+.hero .humanitas-card p { font-size: .94rem; }
+.humanitas-section .section-title { padding-bottom: 20px; }
+.humanitas-section .section-title p { max-width: 900px; margin: 20px auto 0; line-height: 1.8; }
+.reading-width { max-width: 930px; margin: auto; }
+.reading-width p, .history p { line-height: 1.9; }
+.history { border-left: 3px solid var(--accent-color); padding: 12px 0 12px 30px; margin-top: 48px; }
+.history h3 { font-size: 1.6rem; }
+blockquote { text-align: center; font-size: 1.3rem; max-width: 800px; margin: 45px auto 0; color: #99d7c9; }
+.service-block h3 { font-size: 1.45rem; }
+.service-block li { margin-bottom: 12px; line-height: 1.7; }
+.service-block ul { margin-top: 24px; padding-left: 21px; }
+.service-block.featured { grid-column: 1 / -1; border-color: #338873; }
+.legal-note { scroll-margin-top: 110px; background: #071f1c; border-radius: 12px; padding: 26px; margin: 24px 0; }
+.legal-note h4 { font-size: 1.2rem; }
+.section-cta { text-align: center; margin-top: 35px; }
+.humanitas-button { display: inline-block; padding: 17px 28px; border-radius: 8px; background: var(--accent-color); color: white; }
+.humanitas-button:hover { color: white; background: #006b58; }
+.process-list { list-style: none; max-width: 950px; padding: 0; margin: 30px auto 45px; }
+.process-list li { display: flex; gap: 26px; padding: 24px 0; border-bottom: 1px solid #ffffff15; }
+.step-number { color: #65c8b6; font-size: 2rem; font-weight: 700; }
+.process-list h3 { font-size: 1.25rem; }
+.process-list p { margin-bottom: 0; line-height: 1.8; }
+.person-initials { width: 76px; height: 76px; display: grid; place-items: center; border-radius: 50%; background: #123d33; color: #8fe2ca; font-size: 1.5rem; margin-bottom: 24px; }
+.person-role { color: #91d9c8; font-size: .94rem; margin: 12px 0 20px !important; }
+.person-card details p { margin-top: 16px; font-size: .95rem; }
+summary { cursor: pointer; color: var(--heading-color); padding: 6px 0; }
+.subsection-title { margin: 60px 0 30px; max-width: 900px; }
+.humanitas-faq { padding: 20px 24px; margin-bottom: 14px; background: var(--surface-color); border-radius: 12px; }
+.humanitas-faq summary { font-weight: 600; line-height: 1.7; }
+.humanitas-faq p { padding-top: 18px; margin-bottom: 0; }
+.contact .contact-wrapper { grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); }
+.contact .contact-form-panel { min-width: 0; }
+.contact .contact-form-panel .form-container { padding: 40px; }
+.contact .contact-info-panel .humanitas-card { background: #ffffff09; margin-top: 22px; padding: 22px; }
+.contact .form-control { background-color: #17191b; border: 1px solid #ffffff35; color: #fff; min-height: 48px; }
+.contact select option { background: #17191b; color: white; }
+.contact label { line-height: 1.6; }
+.contact .form-control:disabled { background: #17191b; color: #d2d2d2; opacity: .8; }
+.contact .btn-submit:disabled, .contact fieldset:disabled .btn-submit { opacity: .5; cursor: not-allowed; }
+.contact-status { margin: 22px 0 0; font-size: .92rem; color: #b6d9d0; }
+.humanitas-footer { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 35px; align-items: center; padding: 25px 0; }
+.footer-logo { width: 220px; max-height: 135px; object-fit: contain; object-position: left; margin-bottom: 20px; }
+.humanitas-footer nav { display: flex; flex-direction: column; gap: 14px; }
+.humanitas-footer nav a { color: var(--default-color); }
+.hero .hero-stats { margin-top: 30px; }
+.hero .hero-image-container { margin-top: 48px; }
+.hero .hero-image img { aspect-ratio: 4 / 3; object-fit: cover; }
+.about .image-box img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 60% center; }
+.humanitas-photo-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
+.humanitas-photo { min-width: 0; margin: 0; }
+.humanitas-photo > a { display: block; position: relative; overflow: hidden; border-radius: 16px; background: var(--surface-color); }
+.humanitas-photo img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .5s ease; }
+.humanitas-photo.portrait img { object-position: center 28%; }
+.humanitas-photo figcaption { margin-top: 14px; font-size: .92rem; line-height: 1.6; color: var(--default-color); }
+.photo-expand { position: absolute; right: 14px; bottom: 14px; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: #071f1cce; color: white; transition: background-color .3s ease; }
+.humanitas-photo > a:hover img { transform: scale(1.04); }
+.humanitas-photo > a:hover .photo-expand { background-color: var(--accent-color); }
+.gallery-caption { margin: 22px 0 0; color: #91d9c8; font-size: .9rem; }
+.process-photos { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; margin-top: 40px; align-items: start; }
+.process-photos .online img { aspect-ratio: 1440 / 900; object-fit: contain; background: #101010; }
+.process-photos .materials img { aspect-ratio: 1 / 1; object-position: center 65%; }
+@media (max-width: 767px) {
+  .humanitas-photo-gallery, .process-photos { grid-template-columns: 1fr; }
+  .about .image-box img { aspect-ratio: 4 / 3; }
+  .process-photos .materials img { aspect-ratio: 4 / 3; }
+}
+.about .image-wrapper { margin-bottom: 45px; }
+.about .content > p { line-height: 1.85; }
+.about .features-list { margin-top: 30px; }
+.services .services-container .service-item .service-content { min-width: 0; width: 100%; }
+.services .services-container .service-item .service-title { padding-right: 38px; }
+.services .service-content ul { padding-left: 20px; line-height: 1.75; font-size: .95rem; }
+.services .service-content li { margin-bottom: 12px; }
+.services .legal-note p { font-size: .92rem; line-height: 1.8; }
+.services .legal-note h4 { line-height: 1.5; }
+.services .services-container .service-secondary { flex-direction: column; }
+.services .services-container .service-secondary .service-icon { flex: 0 0 80px; }
+.services .services-container .service-secondary .service-content { display: flex; flex-direction: column; flex: 1; }
+.services .services-container .service-secondary .service-link { margin-top: auto; padding-top: 16px; }
+@media (min-width: 992px) {
+  .services .services-container .service-featured .service-content { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); column-gap: 40px; align-items: start; }
+  .services .service-featured .service-title, .services .service-featured .service-text, .services .service-featured ul, .services .service-featured .service-link { grid-column: 1; }
+  .services .service-featured .legal-note { grid-column: 2; grid-row: 1 / 5; margin: 0; }
+  .services .services-container .service-featured .service-number { top: auto; bottom: 20px; }
+}
+.steps .process-container { padding-left: 30px; padding-right: 15px; }
+.process-connector { margin: 22px 0 0; color: var(--accent-color); font-size: 2rem; }
+.team .member-placeholder { display: grid; place-items: center; height: 220px; background: radial-gradient(ellipse at 70% 20%, #00887033, transparent 65%), linear-gradient(145deg, #202c2a, #121918); }
+.team .member-placeholder .person-initials { margin: 0; width: 110px; height: 110px; font-size: 2.2rem; border: 1px solid #65c8b638; }
+.team .member-info details { text-align: left; }
+.team .member-info details p { margin-top: 18px; }
+.team .member-info details summary { text-align: center; }
+.team .member-info > span { min-height: 48px; font-size: .78rem; }
+.faq .faq-header { width: 100%; border: 0; text-align: left; font-family: inherit; background: transparent; color: inherit; }
+.faq .faq-question { flex: 1; font-size: 1.1rem; font-weight: 600; color: var(--heading-color); line-height: 1.5; transition: color .3s ease; }
+.faq .faq-active .faq-question { color: var(--accent-color); }
+.faq .faq-item:not(.faq-active) .faq-content .content-inner { padding-top: 0; padding-bottom: 0; }
+.humanitas-section .section-title .description-title { overflow-wrap: anywhere; }
+@media (max-width: 767px) {
+  .services .services-container .service-item .service-icon { flex-basis: 56px; font-size: 1.5rem; }
+  .services .services-container .service-item .service-content { padding: 24px 20px; }
+  .services .legal-note { padding: 18px; }
+  .steps .process-container { padding: 20px 0; }
+  .faq .faq-item .faq-header { gap: 12px; padding: 18px; }
+  .faq .faq-question { font-size: 1rem; }
+}
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #80d9c7; outline-offset: 5px; }
+@media (max-width: 1199px) { .humanitas-grid.four { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 991px) { .contact .contact-wrapper { grid-template-columns: 1fr; } .humanitas-grid.three { grid-template-columns: 1fr; } .humanitas-footer { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 575px) { .hero { padding-top: 55px; } .humanitas-grid, .humanitas-grid.four, .humanitas-footer { grid-template-columns: 1fr; } .humanitas-card, .featured-service { padding: 24px; } .contact .contact-form-panel .form-container, .contact .contact-info-panel { padding: 24px; } .header .logo img { max-width: 155px; max-height: 44px; } .header .logo img + img { width: 38px; } .process-list li { gap: 18px; } }
+/* Transiciones de Nexa en los bloques adaptados a Humanitas. */
+.humanitas-card { position: relative; }
+.humanitas-card::after { content: ""; position: absolute; inset: 0; border: 1px solid #65c8b6; border-radius: inherit; opacity: 0; pointer-events: none; transition: opacity .3s ease, box-shadow .3s ease; }
+.humanitas-card > i { transition: transform .3s ease; }
+.person-initials { transition: transform .3s ease, box-shadow .3s ease; }
+.featured-service { transition: border-color .3s ease, box-shadow .3s ease; }
+.humanitas-faq { transition: background-color .3s ease, box-shadow .3s ease; }
+.humanitas-faq[open] { box-shadow: inset 3px 0 var(--accent-color); }
+.humanitas-faq[open] > p, .person-card details[open] > p { animation: humanitas-reveal .3s ease both; }
+@keyframes humanitas-reveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (hover: hover) {
+  .humanitas-card:hover::after, .humanitas-card:focus-within::after { opacity: 1; box-shadow: 0 12px 30px #00887018; }
+  .humanitas-card:hover > i { transform: translateY(-5px); }
+  .person-card:hover .person-initials { transform: scale(1.08); box-shadow: 0 0 0 7px #65c8b612; }
+  .featured-service:hover { border-color: #65c8b6; box-shadow: 0 15px 40px #00887020; }
+  .humanitas-faq:hover { background-color: color-mix(in srgb, var(--surface-color), var(--accent-color) 8%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  [data-aos] { opacity: 1 !important; transform: none !important; }
+}
