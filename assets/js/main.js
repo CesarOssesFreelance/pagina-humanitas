@@ -180,6 +180,54 @@
   });
 
   /**
+   * Humanitas contact form (Web3Forms)
+   */
+  const contactForm = document.querySelector('#humanitas-contact');
+
+  if (contactForm) {
+    const contactStatus = contactForm.querySelector('#contact-status');
+    const contactSubmit = contactForm.querySelector('button[type="submit"]');
+    const defaultButtonContent = contactSubmit.innerHTML;
+
+    contactForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+
+      if (!contactForm.reportValidity()) return;
+
+      contactSubmit.disabled = true;
+      contactSubmit.textContent = 'Enviando…';
+      contactStatus.className = 'contact-status';
+      contactStatus.textContent = 'Estamos enviando tu solicitud…';
+
+      try {
+        const response = await fetch(contactForm.action, {
+          method: 'POST',
+          headers: {
+            Accept: 'application/json'
+          },
+          body: new FormData(contactForm)
+        });
+        const result = await response.json();
+
+        if (!response.ok || !result.success) {
+          throw new Error(result.message || 'No fue posible enviar la solicitud.');
+        }
+
+        contactForm.reset();
+        contactStatus.classList.add('is-success');
+        contactStatus.textContent = '¡Gracias! Recibimos tu solicitud y te contactaremos pronto.';
+      } catch (error) {
+        console.error('Error al enviar el formulario de contacto:', error);
+        contactStatus.classList.add('is-error');
+        contactStatus.textContent = 'No pudimos enviar tu solicitud. Inténtalo nuevamente o escríbenos a contacto@humanitasic.cl.';
+      } finally {
+        contactSubmit.disabled = false;
+        contactSubmit.innerHTML = defaultButtonContent;
+      }
+    });
+  }
+
+  /**
    * Correct scrolling position upon page load for URLs containing hash links.
    */
   window.addEventListener('load', function(e) {

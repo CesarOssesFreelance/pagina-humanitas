@@ -63,6 +63,10 @@ summary { cursor: pointer; color: var(--heading-color); padding: 6px 0; }
 .contact .form-control:disabled { background: #17191b; color: #d2d2d2; opacity: .8; }
 .contact .btn-submit:disabled, .contact fieldset:disabled .btn-submit { opacity: .5; cursor: not-allowed; }
 .contact-status { margin: 22px 0 0; font-size: .92rem; color: #b6d9d0; }
+.contact-status:empty { display: none; }
+.contact-status.is-success { color: #8fe2ca; }
+.contact-status.is-error { color: #ffb4ab; }
+.contact-botcheck { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 .humanitas-footer { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 35px; align-items: center; padding: 25px 0; }
 .footer-logo { width: 220px; max-height: 135px; object-fit: contain; object-position: left; margin-bottom: 20px; }
 .humanitas-footer nav { display: flex; flex-direction: column; gap: 14px; }

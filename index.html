@@ -1477,8 +1477,12 @@
                 <p>
                   Los campos marcados con * son obligatorios.
                 </p>
-                <form id="humanitas-contact" aria-describedby="contact-status">
-                  <fieldset disabled>
+                <form id="humanitas-contact" action="https://api.web3forms.com/submit" method="POST" aria-describedby="contact-status">
+                  <input type="hidden" name="access_key" value="3523f1e1-8059-4a5b-9747-180e7fc9cf48">
+                  <input type="hidden" name="subject" value="Nueva solicitud de contacto desde Humanitas IC">
+                  <input type="hidden" name="from_name" value="Sitio web Humanitas IC">
+                  <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" class="contact-botcheck" aria-hidden="true">
+                  <fieldset>
                     <div class="row g-3">
                       <div class="col-md-6">
                         <label for="contact-name" class="form-label">
@@ -1539,7 +1543,7 @@
                         <label for="contact-subject" class="form-label">
                           Tema de interés *
                         </label>
-                        <select id="contact-subject" name="subject" class="form-control" required>
+                        <select id="contact-subject" name="Tema de interés" class="form-control" required>
                           <option value="">
                             Selecciona una opción
                           </option>
@@ -1593,10 +1597,7 @@
                       </div>
                     </div>
                   </fieldset>
-                  <p id="contact-status" class="contact-status" role="status">
-                    Próximamente podrás enviar tu solicitud desde este formulario.
-                  </p>
-                  <!-- Formulario sin servicio de envio. Mantener desactivado hasta configurar el proveedor externo. -->
+                  <p id="contact-status" class="contact-status" role="status" aria-live="polite"></p>
                 </form>
               </div>
             </div>
