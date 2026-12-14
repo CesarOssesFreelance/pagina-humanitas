@@ -194,6 +194,14 @@
 
       if (!contactForm.reportValidity()) return;
 
+      const captchaResponse = contactForm.querySelector('[name="h-captcha-response"]');
+
+      if (!captchaResponse || !captchaResponse.value) {
+        contactStatus.className = 'contact-status is-error';
+        contactStatus.textContent = 'Confirma que no eres un robot antes de enviar la solicitud.';
+        return;
+      }
+
       contactSubmit.disabled = true;
       contactSubmit.textContent = 'Enviando…';
       contactStatus.className = 'contact-status';
@@ -221,6 +229,7 @@
         contactStatus.classList.add('is-error');
         contactStatus.textContent = 'No pudimos enviar tu solicitud. Inténtalo nuevamente o escríbenos a contacto@humanitasic.cl.';
       } finally {
+        if (typeof hcaptcha !== 'undefined') hcaptcha.reset();
         contactSubmit.disabled = false;
         contactSubmit.innerHTML = defaultButtonContent;
       }
