@@ -21,6 +21,7 @@ const organization = {
   '@context': 'https://schema.org', '@type': 'EducationalOrganization',
   name: 'Humanitas IC', alternateName: 'Humanitas IC, Instituto de Capacitación',
   description, slogan: 'Humanizar la educación, transformar la escuela.',
+  email: 'contacto@humanitasic.cl',
   foundingDate: '2017', areaServed: { '@type': 'Country', name: 'Chile' },
   knowsAbout: ['Inclusión educativa', 'Autismo', 'Diseño Universal para el Aprendizaje', 'Asistencia Técnica Educativa'],
   ...(base ? { url: base.href, '@id': base.href + '#organizacion', logo: asset('assets/img/social/humanitas-logo.png') } : {})
@@ -35,6 +36,7 @@ const metadata = `<!-- SEO:BEGIN -->
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${description}">
   <meta property="og:image" content="${escape(image)}">
+  <meta property="og:image:secure_url" content="${escape(image)}">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
